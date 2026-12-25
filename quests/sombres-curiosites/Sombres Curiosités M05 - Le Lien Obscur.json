@@ -1,0 +1,3071 @@
+{
+ "SaveName": "",
+ "Date": "",
+ "VersionNumber": "",
+ "GameMode": "",
+ "GameType": "",
+ "GameComplexity": "",
+ "Tags": [],
+ "Gravity": 0.5,
+ "PlayArea": 0.5,
+ "Table": "",
+ "Sky": "",
+ "Note": "",
+ "TabStates": {},
+ "LuaScript": "",
+ "LuaScriptState": "",
+ "XmlUI": "",
+ "ObjectStates": [
+  {
+   "GUID": "76c559",
+   "Name": "Infinite_Bag",
+   "Transform": {
+    "posX": 0.0,
+    "posY": 2.0,
+    "posZ": 0.0,
+    "rotX": 0.0,
+    "rotY": 0.0,
+    "rotZ": 0.0,
+    "scaleX": 1.0,
+    "scaleY": 1.0,
+    "scaleZ": 1.0
+   },
+   "Nickname": "Sombres Curiosités M05 - Le Lien Obscur",
+   "Description": "",
+   "GMNotes": "",
+   "AltLookAngle": {
+    "x": 0.0,
+    "y": 0.0,
+    "z": 0.0
+   },
+   "ColorDiffuse": {
+    "r": 1.0,
+    "g": 0.782907367,
+    "b": 0.5019608
+   },
+   "LayoutGroupSortIndex": 0,
+   "Value": 0,
+   "Locked": false,
+   "Grid": true,
+   "Snap": true,
+   "IgnoreFoW": false,
+   "MeasureMovement": false,
+   "DragSelectable": true,
+   "Autoraise": true,
+   "Sticky": true,
+   "Tooltip": true,
+   "GridProjection": false,
+   "HideWhenFaceDown": false,
+   "HiddenSilhouette": false,
+   "Hands": false,
+   "LuaScript": "",
+   "LuaScriptState": "",
+   "XmlUI": "",
+   "ContainedObjects": [
+    {
+     "GUID": "8a28bc",
+     "Name": "Bag",
+     "Transform": {
+      "posX": -88.48755,
+      "posY": 3.49438572,
+      "posZ": -16.7853336,
+      "rotX": 0.352066845,
+      "rotY": 359.221832,
+      "rotZ": 0.5559384,
+      "scaleX": 1.0,
+      "scaleY": 1.0,
+      "scaleZ": 1.0
+     },
+     "Nickname": "SET_",
+     "Description": "",
+     "GMNotes": "",
+     "AltLookAngle": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     },
+     "ColorDiffuse": {
+      "r": 0.7058823,
+      "g": 0.366520882,
+      "b": 0.0
+     },
+     "LayoutGroupSortIndex": 0,
+     "Value": 0,
+     "Locked": false,
+     "Grid": true,
+     "Snap": true,
+     "IgnoreFoW": false,
+     "MeasureMovement": false,
+     "DragSelectable": true,
+     "Autoraise": true,
+     "Sticky": true,
+     "Tooltip": true,
+     "GridProjection": false,
+     "HideWhenFaceDown": false,
+     "Hands": false,
+     "MaterialIndex": -1,
+     "MeshIndex": -1,
+     "LuaScript": "--592b4a,-8.5750,0.9600,17.1500,0.0000,180.0000,0.0000\r\n--447e23,8.5750,0.9600,17.1500,0.0000,0.0000,0.0000\r\n--173d2a,-8.5750,0.9600,0.0000,0.0000,0.0000,0.0000\r\n--0c5fc2,8.5750,0.9600,0.0000,0.0000,180.0000,0.0000\r\n--2f0ef4,-8.5750,0.9600,-17.1500,0.0000,90.0000,0.0000\r\n--46dcee,8.5750,0.9600,-17.1500,0.0000,270.0000,0.0000\r\n--583d45,0.0000,1.0700,23.2383,0.0000,90.0000,0.0000\r\n--c2a98d,9.0609,1.0700,19.8083,0.0000,180.0000,0.0000\r\n--47f41a,-11.1475,1.0700,11.3476,0.0000,90.0000,0.0000\r\n--c647d5,0.0000,1.0700,11.2904,0.0000,90.0000,0.0000\r\n--56fcbd,6.0597,1.0700,11.4333,0.0000,90.0000,0.0000\r\n--3ac772,0.0000,1.0700,5.9453,0.0000,90.0000,0.0000\r\n--7e70c6,2.6868,1.0700,-2.5153,0.0000,180.0000,0.0000\r\n--a49ede,-11.1475,1.0700,-6.7742,0.0000,90.0000,0.0000\r\n--b93b1d,3.0298,1.0700,-14.6347,0.0000,180.0000,0.0000\r\n--0ac364,8.4321,1.0700,-19.8654,0.0000,180.0000,0.0000\r\n--debc54,0.0000,1.0700,-23.0953,0.0000,90.0000,0.0000\r\n--3e3b6a,-10.4615,1.0600,22.9810,0.0000,0.0000,0.0000\r\n--cd4e8b,11.7192,1.0600,22.6952,0.0000,0.0000,0.0000\r\n--54d213,-3.1727,1.0600,11.3476,0.0000,0.0000,0.0000\r\n--dc635b,11.2047,1.0600,11.4333,0.0000,0.0000,0.0000\r\n--dbd2b0,-14.6632,1.0600,5.7738,0.0000,0.0000,0.0000\r\n--75dd7e,-14.5775,1.0600,-11.4619,0.0000,0.0000,0.0000\r\n--50465b,-4.4018,1.0600,-22.9524,0.0000,0.0000,0.0000\r\n--373028,11.4905,1.0600,-23.2954,0.0000,0.0000,0.0000\r\n--58b438,-2.7726,1.0600,5.4880,0.0000,0.0000,180.0000\r\n--a524c1,17.1500,0.9600,17.1500,0.0000,270.0000,0.0000\r\n--e08784,-17.1500,0.9600,0.1143,0.0000,90.0000,0.0000\r\n--a2961f,4.1160,0.9600,-25.7250,0.0000,0.0000,0.0000\r\n--1d06ed,2.7726,0.9600,-4.3701,0.0000,0.0000,0.0000\r\n--3a099a,-3.0012,1.0600,-5.8596,0.0000,180.0000,0.0000\r\n--d24a3d,8.6608,1.0600,-5.8596,0.0000,180.0000,0.0000\r\n--43cc5f,-2.8583,1.0600,-11.4333,0.0000,180.0000,0.0000\r\n--b25813,3.0012,1.0600,-11.4333,0.0000,180.0000,0.0000\r\n--f25db6,8.6608,1.0600,-11.4333,0.0000,180.0000,0.0000\r\n--c7ee4b,2.9155,1.1100,16.3783,0.0000,180.0000,180.0000\r\n--1898b4,-38.3000,0.9600,0.7000,0.0000,90.0000,0.0000\r\n--9997b7,-38.3000,1.0300,-7.5000,0.0000,270.0000,0.0000\r\n--d23861,-38.3000,1.0300,-15.0000,0.0000,270.0000,0.0000\r\n",
+     "LuaScriptState": "",
+     "XmlUI": "",
+     "ContainedObjects": [
+      {
+       "GUID": "592b4a",
+       "Name": "Custom_Tile",
+       "Transform": {
+        "posX": 31.9170837,
+        "posY": 2.9095,
+        "posZ": -12.8903179,
+        "rotX": 359.895264,
+        "rotY": 179.994858,
+        "rotZ": 359.2425,
+        "scaleX": 8.54,
+        "scaleY": 1.0,
+        "scaleZ": 8.54
+       },
+       "Nickname": "5R",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": false,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558063294/1BCA962A61C60C7BCE040A57CD35A7A9948EA5AB/",
+        "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558063294/1BCA962A61C60C7BCE040A57CD35A7A9948EA5AB/",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomTile": {
+         "Type": 0,
+         "Thickness": 0.1,
+         "Stackable": false,
+         "Stretch": true
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "447e23",
+       "Name": "Custom_Tile",
+       "Transform": {
+        "posX": 14.214304,
+        "posY": 4.278488,
+        "posZ": -19.082571,
+        "rotX": 0.594144046,
+        "rotY": 180.030624,
+        "rotZ": 359.5397,
+        "scaleX": 8.54,
+        "scaleY": 1.0,
+        "scaleZ": 8.54
+       },
+       "Nickname": "9V",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": false,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558089482/BE39D6B8AD54099A20613A3E7EB019A9354A0F22/",
+        "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558089482/BE39D6B8AD54099A20613A3E7EB019A9354A0F22/",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomTile": {
+         "Type": 0,
+         "Thickness": 0.1,
+         "Stackable": false,
+         "Stretch": true
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "173d2a",
+       "Name": "Custom_Tile",
+       "Transform": {
+        "posX": 15.2587051,
+        "posY": 3.86052322,
+        "posZ": -17.3378162,
+        "rotX": 0.738443732,
+        "rotY": 179.97171,
+        "rotZ": 359.5118,
+        "scaleX": 8.54,
+        "scaleY": 1.0,
+        "scaleZ": 8.54
+       },
+       "Nickname": "4V",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": false,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558065430/737FCCA6E24366F4E2BF9BBE28508038C6C99B78/",
+        "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558065430/737FCCA6E24366F4E2BF9BBE28508038C6C99B78/",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomTile": {
+         "Type": 0,
+         "Thickness": 0.1,
+         "Stackable": false,
+         "Stretch": true
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "0c5fc2",
+       "Name": "Custom_Tile",
+       "Transform": {
+        "posX": 13.9235592,
+        "posY": 4.05986452,
+        "posZ": -17.0509186,
+        "rotX": 0.7408207,
+        "rotY": 179.975342,
+        "rotZ": 179.556778,
+        "scaleX": 8.54,
+        "scaleY": 1.0,
+        "scaleZ": 8.54
+       },
+       "Nickname": "3V",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": false,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558116329/514FFF5B6118D6CF822B7929744E7411EB81F541/",
+        "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558116329/514FFF5B6118D6CF822B7929744E7411EB81F541/",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomTile": {
+         "Type": 0,
+         "Thickness": 0.1,
+         "Stackable": false,
+         "Stretch": true
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "2f0ef4",
+       "Name": "Custom_Tile",
+       "Transform": {
+        "posX": -9.662269,
+        "posY": 3.05955553,
+        "posZ": -25.0451012,
+        "rotX": 0.261601269,
+        "rotY": 180.00061,
+        "rotZ": 359.834351,
+        "scaleX": 8.54,
+        "scaleY": 1.0,
+        "scaleZ": 8.54
+       },
+       "Nickname": "8R",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": false,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558110880/06E2661D531D78AA9ECB011610EB6C68175189B1/",
+        "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558110880/06E2661D531D78AA9ECB011610EB6C68175189B1/",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomTile": {
+         "Type": 0,
+         "Thickness": 0.1,
+         "Stackable": false,
+         "Stretch": true
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "46dcee",
+       "Name": "Custom_Tile",
+       "Transform": {
+        "posX": 28.0341434,
+        "posY": 3.34258533,
+        "posZ": -1.58420789,
+        "rotX": 359.862061,
+        "rotY": 180.009521,
+        "rotZ": 359.371033,
+        "scaleX": 8.54,
+        "scaleY": 1.0,
+        "scaleZ": 8.54
+       },
+       "Nickname": "1R",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": false,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558105513/AB04BC43021E41D7814B521553A61D8C0EC456A9/",
+        "ImageSecondaryURL": "https://steamusercontent-a.akamaihd.net/ugc/844837477558105513/AB04BC43021E41D7814B521553A61D8C0EC456A9/",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomTile": {
+         "Type": 0,
+         "Thickness": 0.1,
+         "Stackable": false,
+         "Stretch": true
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "583d45",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "c2a98d",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "47f41a",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "c647d5",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "56fcbd",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "3ac772",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "7e70c6",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.1488419,
+        "posY": 0.9811949,
+        "posZ": -14.8246918,
+        "rotX": 2.37692657e-05,
+        "rotY": -0.00144116988,
+        "rotZ": -9.576002e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.191999972,
+        "g": 0.701,
+        "b": 0.167999953
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "a49ede",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "b93b1d",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2420177,
+        "posY": 0.9811957,
+        "posZ": -12.2795839,
+        "rotX": -8.63533046e-07,
+        "rotY": 6.14717e-05,
+        "rotZ": -1.89602758e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.117999978,
+        "g": 0.53,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "0ac364",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "debc54",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -30.2786255,
+        "posY": 0.9811943,
+        "posZ": -17.1395664,
+        "rotX": -5.420791e-07,
+        "rotY": -7.513208e-05,
+        "rotZ": -1.9835e-06,
+        "scaleX": 1.69999945,
+        "scaleY": 1.24662757,
+        "scaleZ": 1.69999945
+       },
+       "Nickname": "Door - Closed",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.856,
+        "g": 0.09999997,
+        "b": 0.09399996
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498512510/655E2A6B2974143DD657ECF2C5AAA369826C1679/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+        "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+        "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+        "Convex": true,
+        "MaterialIndex": 0,
+        "TypeIndex": 1,
+        "CustomShader": {
+         "SpecularColor": {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0
+         },
+         "SpecularIntensity": 0.2,
+         "SpecularSharpness": 2.0,
+         "FresnelStrength": 0.0500000045
+        },
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "States": {
+        "2": {
+         "GUID": "7e1089",
+         "Name": "Custom_Model",
+         "Transform": {
+          "posX": -27.088192,
+          "posY": 0.9705881,
+          "posZ": -17.9118729,
+          "rotX": 1.27801158e-07,
+          "rotY": 269.998444,
+          "rotZ": -3.67412866e-07,
+          "scaleX": 1.69999945,
+          "scaleY": 1.24562407,
+          "scaleZ": 1.69999945
+         },
+         "Nickname": "Door - Open",
+         "Description": "",
+         "GMNotes": "",
+         "AltLookAngle": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+         },
+         "ColorDiffuse": {
+          "r": 0.9999998,
+          "g": 0.992160261,
+          "b": 0.9999998
+         },
+         "LayoutGroupSortIndex": 0,
+         "Value": 0,
+         "Locked": false,
+         "Grid": false,
+         "Snap": true,
+         "IgnoreFoW": false,
+         "MeasureMovement": false,
+         "DragSelectable": true,
+         "Autoraise": true,
+         "Sticky": true,
+         "Tooltip": true,
+         "GridProjection": false,
+         "CustomMesh": {
+          "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498526045/442D365732E8843031BBDFCEB3E7436DE5507342/",
+          "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498539512/08900BD26C7441865FE8639D9E56F0079CEBB972/",
+          "NormalURL": "https://steamusercontent-a.akamaihd.net/ugc/269469645498541587/FAB72C002C59117BC85386570CE4F2B023DA37B2/",
+          "ColliderURL": "https://steamusercontent-a.akamaihd.net/ugc/269470216299028249/F418300E5FA9637F30F077880D27E5A2F7B37BFA/",
+          "Convex": true,
+          "MaterialIndex": 0,
+          "TypeIndex": 1,
+          "CustomShader": {
+           "SpecularColor": {
+            "r": 1.0,
+            "g": 1.0,
+            "b": 1.0
+           },
+           "SpecularIntensity": 0.2,
+           "SpecularSharpness": 2.0,
+           "FresnelStrength": 0.0500000045
+          },
+          "CastShadows": true
+         },
+         "LuaScript": "",
+         "LuaScriptState": "",
+         "XmlUI": ""
+        }
+       }
+      },
+      {
+       "GUID": "3e3b6a",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "cd4e8b",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "54d213",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "dc635b",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "dbd2b0",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "75dd7e",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "50465b",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -45.40886,
+        "posY": 1.1316632,
+        "posZ": -19.21961,
+        "rotX": -0.000408571941,
+        "rotY": 359.9559,
+        "rotZ": 0.000537801359,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307596096154/EA3905FFAA367831F411FB0396D96030F7E21579/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "373028",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -44.3142471,
+        "posY": 1.29916263,
+        "posZ": -14.5992584,
+        "rotX": -4.605601e-05,
+        "rotY": -0.00225181459,
+        "rotZ": 180.0,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844838023961189014/DEBC36A21D22B9EABF416421AE38ED16C98C5FB7/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "58b438",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -44.8615379,
+        "posY": 1.29916155,
+        "posZ": -16.7397766,
+        "rotX": -2.99380736e-05,
+        "rotY": -0.003649541,
+        "rotZ": 180.0,
+        "scaleX": 1.67499912,
+        "scaleY": 1.67499912,
+        "scaleZ": 1.67499912
+       },
+       "Nickname": "Objective token",
+       "Description": "5xp",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499851519/D3024CC8DF509B58B81C4DC146580866E985DA0E/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844838023961191747/E5FD5F8EFEF7D394797055175D2A61AF5FB4C47F/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 1,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "a524c1",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -44.40703,
+        "posY": 1.159161,
+        "posZ": -10.44131,
+        "rotX": -0.000294087367,
+        "rotY": 0.03383334,
+        "rotZ": -0.00011340341,
+        "scaleX": 1.95,
+        "scaleY": 1.95,
+        "scaleZ": 1.95
+       },
+       "Nickname": "Zombie Spawn",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499850140/3D130A425B4D0BBD1D485A1C0D135226DC2584F8/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307598549390/CE15540A1D5107993A6A0CFD56817AA7B4C840D5/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "e08784",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -44.40703,
+        "posY": 1.159161,
+        "posZ": -10.44131,
+        "rotX": -0.000294087367,
+        "rotY": 0.03383334,
+        "rotZ": -0.00011340341,
+        "scaleX": 1.95,
+        "scaleY": 1.95,
+        "scaleZ": 1.95
+       },
+       "Nickname": "Zombie Spawn",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499850140/3D130A425B4D0BBD1D485A1C0D135226DC2584F8/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307598549390/CE15540A1D5107993A6A0CFD56817AA7B4C840D5/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "a2961f",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -44.40703,
+        "posY": 1.159161,
+        "posZ": -10.44131,
+        "rotX": -0.000294087367,
+        "rotY": 0.03383334,
+        "rotZ": -0.00011340341,
+        "scaleX": 1.95,
+        "scaleY": 1.95,
+        "scaleZ": 1.95
+       },
+       "Nickname": "Zombie Spawn",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499850140/3D130A425B4D0BBD1D485A1C0D135226DC2584F8/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307598549390/CE15540A1D5107993A6A0CFD56817AA7B4C840D5/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "1d06ed",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -44.50616,
+        "posY": 1.1601876,
+        "posZ": -6.101427,
+        "rotX": 0.0180674344,
+        "rotY": 0.025484072,
+        "rotZ": 0.00403779838,
+        "scaleX": 1.95,
+        "scaleY": 1.95,
+        "scaleZ": 1.95
+       },
+       "Nickname": "Zombie Spawn (inactive)",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431499850140/3D130A425B4D0BBD1D485A1C0D135226DC2584F8/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/844837307598545163/59F48D63BEEADA646F926E6E57A1F7C341E812CC/",
+        "NormalURL": "",
+        "ColliderURL": "",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 0,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "3a099a",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": 75.07,
+        "posY": 13.1869087,
+        "posZ": 1.41616845,
+        "rotX": 9.488227e-07,
+        "rotY": 269.996674,
+        "rotZ": 359.946869,
+        "scaleX": 1.39999986,
+        "scaleY": 1.39999986,
+        "scaleZ": 1.39999986
+       },
+       "Nickname": "Abomination",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.817073166,
+        "g": 0.817073166,
+        "b": 0.817073166
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abomination_final.obj",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/767148738467393577/7D9981D9259B0796B20FF9375FC8230F0222EDEB/",
+        "NormalURL": "",
+        "ColliderURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abomination_collider.obj",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 1,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "Tags": [
+        "Frozen"
+       ]
+      },
+      {
+       "GUID": "d24a3d",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": 75.07052,
+        "posY": 13.1969728,
+        "posZ": -12.0011377,
+        "rotX": 6.60340561e-07,
+        "rotY": 89.98806,
+        "rotZ": 0.0531301722,
+        "scaleX": 1.59999967,
+        "scaleY": 1.59999967,
+        "scaleZ": 1.59999967
+       },
+       "Nickname": "Abominatroll",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.7019608,
+        "g": 0.7019608,
+        "b": 0.7019608
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abominatroll_final.obj",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/800922305506562736/2D9094F3E0023E258AF242A6B3138DBB1442F4CF/",
+        "NormalURL": "",
+        "ColliderURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abominatroll_collider.obj",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 1,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "Tags": [
+        "Frozen"
+       ]
+      },
+      {
+       "GUID": "43cc5f",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": -74.0,
+        "posY": 13.327877,
+        "posZ": -30.0,
+        "rotX": -0.00207909453,
+        "rotY": 45.00803,
+        "rotZ": -0.000324465218,
+        "scaleX": 0.6000004,
+        "scaleY": 0.6000004,
+        "scaleZ": 0.6000004
+       },
+       "Nickname": "Abominarat",
+       "Description": "When an Abominarat Spawn Card is drawn, don't spawn it in the current Spawn Zone, instead, it is placed 1 Zone away from the noisiest Zone on the board, in a Zone with an open passage to the noisiest zone (if several options are available, players choose). ",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.9999998,
+        "g": 0.992160261,
+        "b": 0.9999998
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://steamusercontent-a.akamaihd.net/ugc/16671666056647479460/222752DC231055198C729BE136B90F419462C418/",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/950724431505207053/A93ABF97ADAE0AE597C12278090CFA86BBC0CB78/",
+        "NormalURL": "",
+        "ColliderURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abominarat_collider.obj",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 1,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "Tags": [
+        "Frozen"
+       ]
+      },
+      {
+       "GUID": "b25813",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": 75.07045,
+        "posY": 13.1924486,
+        "posZ": -7.11488152,
+        "rotX": 1.769746e-05,
+        "rotY": 89.98843,
+        "rotZ": 0.0531449839,
+        "scaleX": 0.7000003,
+        "scaleY": 0.7000003,
+        "scaleZ": 0.7000003
+       },
+       "Nickname": "Abominotaur",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.7019608,
+        "g": 0.7019608,
+        "b": 0.7019608
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abominotaur_final.obj",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/800922747873349495/7BD1BE7ACD9676986D8E8299FE667D2DFD235C32/",
+        "NormalURL": "",
+        "ColliderURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abominotaur_collider.obj",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 1,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "Tags": [
+        "Frozen"
+       ]
+      },
+      {
+       "GUID": "f25db6",
+       "Name": "Custom_Model",
+       "Transform": {
+        "posX": 75.07,
+        "posY": 13.1869087,
+        "posZ": 1.41616845,
+        "rotX": 9.488227e-07,
+        "rotY": 269.996674,
+        "rotZ": 359.946869,
+        "scaleX": 1.39999986,
+        "scaleY": 1.39999986,
+        "scaleZ": 1.39999986
+       },
+       "Nickname": "Abomination",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 0.817073166,
+        "g": 0.817073166,
+        "b": 0.817073166
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": false,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomMesh": {
+        "MeshURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abomination_final.obj",
+        "DiffuseURL": "https://steamusercontent-a.akamaihd.net/ugc/767148738467393577/7D9981D9259B0796B20FF9375FC8230F0222EDEB/",
+        "NormalURL": "",
+        "ColliderURL": "https://raw.githubusercontent.com/abbinantem/ttsDecks/main/models/zombicide/abomination_collider.obj",
+        "Convex": true,
+        "MaterialIndex": 3,
+        "TypeIndex": 1,
+        "CastShadows": true
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "Tags": [
+        "Frozen"
+       ]
+      },
+      {
+       "GUID": "c7ee4b",
+       "Name": "Custom_Token",
+       "Transform": {
+        "posX": -55.0035439,
+        "posY": 2.740847,
+        "posZ": 14.9996929,
+        "rotX": 358.69,
+        "rotY": 89.98866,
+        "rotZ": 179.851,
+        "scaleX": 0.5659379,
+        "scaleY": 1.0,
+        "scaleZ": 0.5659379
+       },
+       "Nickname": "Start Players HERE",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "CustomImage": {
+        "ImageURL": "https://steamusercontent-a.akamaihd.net/ugc/255957580525296669/A88DCA2D570B3FC391A8C16915562A382C4DCD6D/",
+        "ImageSecondaryURL": "",
+        "ImageScalar": 1.0,
+        "WidthScale": 0.0,
+        "CustomToken": {
+         "Thickness": 0.1,
+         "MergeDistancePixels": 15.0,
+         "StandUp": false,
+         "Stackable": false
+        }
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "1898b4",
+       "Name": "Custom_PDF",
+       "Transform": {
+        "posX": 70.00124,
+        "posY": 109.998009,
+        "posZ": 69.85781,
+        "rotX": 0.7266222,
+        "rotY": 2.42589867e-05,
+        "rotZ": 0.006850058,
+        "scaleX": 2.67275023,
+        "scaleY": 1.0,
+        "scaleZ": 2.67275023
+       },
+       "Nickname": "Sombres Curiosités M05 - Le Lien Obscur",
+       "Description": "",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "CustomPDF": {
+        "PDFUrl": "https://drive.google.com/uc?export=download&id=164nR4GI3GGZQqXnLOwQ2J_U9Yq6oQsCa",
+        "PDFPassword": "",
+        "PDFPage": 9,
+        "PDFPageOffset": 0
+       },
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "9997b7",
+       "Name": "Notecard",
+       "Transform": {
+        "posX": 70.001236,
+        "posY": 110.043633,
+        "posZ": 69.85279,
+        "rotX": 1.38292539,
+        "rotY": 0.0001303207,
+        "rotZ": 0.00770984776,
+        "scaleX": 1.0,
+        "scaleY": 1.0,
+        "scaleZ": 1.0
+       },
+       "Nickname": "Le Lien Obscur - Preparazione",
+       "Description": "6 sopravvissuti, 180 min. Regole: PDF, pagina 10.\n- Clic destro su Spawn Zones: Replace spawn zones.\n- Porta blu e porta verde: solo dopo l'obiettivo di quel colore. Un Negromante apre la verde da solo.\n- Le Abominazioni stanno ferme finché non si apre una delle due porte.\nVITTORIA: nessuna Abominazione sul tabellone.",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "LuaScript": "",
+       "LuaScriptState": "",
+       "XmlUI": ""
+      },
+      {
+       "GUID": "d23861",
+       "Name": "Notecard",
+       "Transform": {
+        "posX": 70.001236,
+        "posY": 110.043633,
+        "posZ": 69.85279,
+        "rotX": 1.38292539,
+        "rotY": 0.0001303207,
+        "rotZ": 0.00770984776,
+        "scaleX": 1.0,
+        "scaleY": 1.0,
+        "scaleZ": 1.0
+       },
+       "Nickname": "Le Lien Obscur - Cronache Z",
+       "Description": "Ogni obiettivo: +5 XP a chi lo prende. Se sotto è rosso, pesca un archivio. Se è blu o verde non pescare: si può aprire la porta di quel colore.",
+       "GMNotes": "",
+       "AltLookAngle": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+       },
+       "ColorDiffuse": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0
+       },
+       "LayoutGroupSortIndex": 0,
+       "Value": 0,
+       "Locked": false,
+       "Grid": true,
+       "Snap": true,
+       "IgnoreFoW": false,
+       "MeasureMovement": false,
+       "DragSelectable": true,
+       "Autoraise": true,
+       "Sticky": true,
+       "Tooltip": true,
+       "GridProjection": false,
+       "HideWhenFaceDown": false,
+       "Hands": false,
+       "LuaScript": "--[[\nQuest card for the campaign \"Sombres Curiosités\" by Kristovm: the script of the \"Cronache Z\"\nnotecard. It stands in for the Chroniques Z cards, which the mod doesn't have, and handles the\nquest rules that the mod's scripts can't know about.\n\nThis file is what the quests have in common; utils/build_quest.py puts the quest's own qN.lua after\nit, which sets ARCHIVES, BUTTONS and RULES and can define the functions the mod's scripts call:\n  onSpawnStep()        the turn's Spawn step has started (Game Turn Control)\n  onTurnEnd()          the turn is over (Game Turn Control)\n  onNecromancerCard()  a Necromancer card was drawn; \"cancel\" = nobody spawns (Zombie Movement)\n  onNecromancerOpens() a Necromancer is about to open the door params.guid (Zombie Movement)\nSee quests/README.md. The archive effects are summed up here: the stories are in the author's PDF.\n]]\n\nQUEST_API = 1 -- The mod's scripts look for this on the card tagged \"QuestRules\"\n\n-- Filled in by utils/build_quest.py\nOBJECTIVES = {\"3e3b6a\", \"cd4e8b\", \"54d213\", \"dc635b\", \"dbd2b0\", \"75dd7e\", \"50465b\", \"373028\"}\nSPOTS = {{-10.4615, 1.06, 22.9810}, {11.7192, 1.06, 22.6952}, {-3.1727, 1.06, 11.3476}, {11.2047, 1.06, 11.4333}, {-14.6632, 1.06, 5.7738}, {-14.5775, 1.06, -11.4619}, {-4.4018, 1.06, -22.9524}, {11.4905, 1.06, -23.2954}}\nPIECES = {greenDoor = \"7e70c6\", blueDoor = \"b93b1d\"}\n\nRULES = {}    -- Read by Zombie Movement: noRoomSpawns, vaultsLinked, necromancerOpens, goalSpawn\nARCHIVES = {} -- By number: {text, function to run (optional)}\nBUTTONS = {\n    {\"Pesca archivio\", \"uiDraw\", \"Quando prendi un obiettivo che sotto è rosso\"},\n    {\"Mescola obiettivi\", \"uiShuffle\", \"Solo a inizio partita: rimette e mescola gli obiettivi\"},\n}\n\nCOLOR = {0.95, 0.6, 0.2}\nBLUE_SPAWN = \"59F48D63BEEADA646F926E6E57A1F7C341E812CC\" -- Image of the blue spawn zones\nTURN_CONTROL, MOVEMENT, SPAWN_BOX = \"b04dd0\", \"a9880b\", \"a87f74\"\n\nSTATE = {pile = {}} -- Saved: shuffled, pile (archives still to draw), what the quest adds\n\n\n-------------------------------------------------------------------------------------------------\n-- Loading and buttons\n-------------------------------------------------------------------------------------------------\n\nfunction onLoad(savedData)\n    local saved = savedData and savedData ~= \"\" and JSON.decode(savedData) or {}\n    for key, value in pairs(saved.state or {}) do STATE[key] = value end\n    for key, guid in pairs(saved.pieces or {}) do PIECES[key] = guid end\n    if #ARCHIVES > 0 and #STATE.pile == 0 then STATE.pile = newPile(#ARCHIVES) end\n    if piecesChanged then piecesChanged() end\n    showButtons()\n    if not STATE.ready then Wait.condition(start, layoutReady, 120) end\nend\n\nfunction onSave()\n    return JSON.encode({state = STATE, pieces = PIECES})\nend\n\n-- Once, when Stage has laid out the quest.\nfunction start()\n    STATE.ready = true\n    rememberDoors()\n    if #OBJECTIVES > 0 then shuffleObjectives() end\n    local old = {}\n    for guid, name in pairs({[TURN_CONTROL] = \"Game Turn Control\", [MOVEMENT] = \"Zombie Movement Control\",\n                             [SPAWN_BOX] = \"Spawn Zones\"}) do\n        local object = getObjectFromGUID(guid)\n        if not object or object.getVar(\"QUEST_API\") ~= QUEST_API then table.insert(old, name) end\n    end\n    if #old > 0 then\n        table.sort(old)\n        say(\"ATTENZIONE: questa partita ha una versione vecchia di \" .. table.concat(old, \", \")\n            .. \". Le regole speciali della missione vanno applicate a mano.\")\n    end\nend\n\n-- Stage sets the Global variable hld to 1 while it lays out a set.\nfunction layoutReady()\n    return Global.getVar(\"hld\") == 0 and findObjectives() ~= nil\nend\n\nfunction showButtons()\n    self.clearButtons()\n    for i, button in ipairs(BUTTONS) do addButton(i, button[1], button[2], button[3]) end\nend\n\n-- Two buttons a row, from the bottom of the card up.\nfunction addButton(i, label, clickFunction, tooltip, color)\n    self.createButton({\n        label = label, click_function = clickFunction, function_owner = self, tooltip = tooltip or \"\",\n        -- A notecard is 1 unit wide and high (0.02 thick per unit); x is mirrored for buttons\n        position = {i % 2 == 1 and 0.24 or -0.24, 4, -0.36 + 0.19 * math.floor((i - 1) / 2)},\n        rotation = {0, 180, 0}, scale = {0.155, 1, 0.25},\n        width = 1450, height = 300, font_size = 160,\n        color = color or {0.2, 0.05, 0.05}, font_color = {1, 0.85, 0.6},\n    })\nend\n\n-- Show one button per option instead of the usual ones; pick(option) runs for the one clicked.\n-- options: {{label = ..., color = ...}, ...}\nCHOICE = nil\n\nfunction choose(options, pick)\n    CHOICE = {options = options, pick = pick}\n    self.clearButtons()\n    for i, option in ipairs(options) do addButton(i, option.label, \"uiPick\" .. i, nil, option.color) end\n    addButton(#options + 1, \"Annulla\", \"uiCancel\")\nend\n\nfunction picked(i)\n    local choice = CHOICE\n    uiCancel()\n    if choice and choice.options[i] then choice.pick(choice.options[i]) end\nend\n\nfunction uiPick1() picked(1) end\nfunction uiPick2() picked(2) end\nfunction uiPick3() picked(3) end\nfunction uiPick4() picked(4) end\nfunction uiPick5() picked(5) end\n\nfunction uiCancel()\n    CHOICE = nil\n    showButtons()\nend\n\nfunction say(message)\n    broadcastToAll(message, COLOR)\nend\n\n\n-------------------------------------------------------------------------------------------------\n-- Objectives and archives\n-------------------------------------------------------------------------------------------------\n\n-- The objective tokens, or nil if one of them isn't on the table.\nfunction findObjectives()\n    local tokens = {}\n    for _, guid in ipairs(OBJECTIVES) do\n        local token = getObjectFromGUID(guid)\n        if not token then return nil end\n        table.insert(tokens, token)\n    end\n    return tokens\nend\n\nfunction shuffleObjectives()\n    local tokens = findObjectives()\n    if not tokens then return false end\n    shuffle(tokens)\n    for i, token in ipairs(tokens) do\n        token.setRotation({0, 0, 0}) -- Red side up\n        token.setPosition(SPOTS[i])\n    end\n    STATE.pile = newPile(#ARCHIVES)\n    say(\"Obiettivi mescolati.\")\n    return true\nend\n\nfunction newPile(count)\n    local pile = {}\n    for i = 1, count do pile[i] = i end\n    shuffle(pile)\n    return pile\nend\n\nfunction shuffle(list)\n    for i = #list, 2, -1 do\n        local j = math.random(i)\n        list[i], list[j] = list[j], list[i]\n    end\nend\n\nfunction uiShuffle(_, playerColor)\n    if not shuffleObjectives() then\n        printToColor(\"Manca qualche obiettivo sul tavolo: non posso mescolarli.\", playerColor)\n    end\nend\n\nfunction uiDraw()\n    drawArchive()\nend\n\n-- Draw an archive number, without repeats until they're all out, and say its effect.\nfunction drawArchive()\n    if #STATE.pile == 0 then STATE.pile = newPile(#ARCHIVES) end\n    local number = table.remove(STATE.pile)\n    local archive = ARCHIVES[number]\n    say(\"Archivio \" .. number .. \": \" .. archive[1])\n    if archive[2] then archive[2]() end\n    return number\nend\n\n\n-------------------------------------------------------------------------------------------------\n-- The mod's scripts\n-------------------------------------------------------------------------------------------------\n\nfunction onSpawnStep() end\nfunction onTurnEnd() end\nfunction onNecromancerCard() end\nfunction onNecromancerOpens() end\n\nfunction turnControl() return getObjectFromGUID(TURN_CONTROL) end\nfunction movement() return getObjectFromGUID(MOVEMENT) end\n\n-- Nothing spawns, moves or waits for the players' answer.\nfunction idle()\n    local turn, zombies = turnControl(), movement()\n    if Global.getVar(\"hld\") == 1 or (turn and turn.getVar(\"SPAWNING\")) then return false end\n    if not zombies then return true end\n    local status = zombies.getVar(\"STATUS\")\n    return not zombies.getVar(\"BUSY\") and not zombies.getVar(\"WALL_BREAK_PAUSED\")\n        and status ~= \"planned\" and status ~= \"stale\" and (zombies.getVar(\"ZONE_SPAWN_PENDING\") or 0) == 0\nend\n\n-- Run the tasks one after the other, each when the table is idle.\nTASKS = {}\n\nfunction whenIdle(task)\n    table.insert(TASKS, task)\n    if #TASKS == 1 then nextTask() end\nend\n\nfunction nextTask()\n    Wait.condition(function()\n        TASKS[1]()\n        Wait.time(function()\n            table.remove(TASKS, 1)\n            if #TASKS > 0 then nextTask() end\n        end, 1)\n    end, idle)\nend\n\n-- Doors, by the name they have in PIECES. Another state is another object with another GUID, and the\n-- open doors of the mod even share one, so the script looks for them where they stand. In TTS 2.0 the\n-- scripts on objects don't get onObjectStateChange: the new state shows up as a spawned object.\n-- A quest defines onPieceOpened(name) to know when one opens.\nfunction onObjectSpawn(object)\n    if next(PIECES) and object.getName():find(\"Door\") then Wait.time(checkDoors, 0.3) end\nend\n\nfunction rememberDoors()\n    STATE.doors = {}\n    for name in pairs(PIECES) do\n        local door = piece(name)\n        if door and door.getStateId() > 0 then\n            local p = door.getPosition()\n            STATE.doors[name] = {x = p.x, z = p.z, open = door.getStateId() == 2}\n        end\n    end\nend\n\nfunction checkDoors()\n    if not STATE.doors then return end\n    local opened = {}\n    for _, object in ipairs(getObjects()) do\n        local p = object.getPosition()\n        for name, door in pairs(STATE.doors) do\n            if object.getStateId() > 0 and object.getName():find(\"Door\")\n                and math.abs(p.x - door.x) + math.abs(p.z - door.z) < 0.5 then\n                local open = object.getStateId() == 2\n                if open and not door.open then table.insert(opened, name) end\n                PIECES[name], door.open = object.guid, open\n            end\n        end\n    end\n    if piecesChanged then piecesChanged() end\n    for _, name in ipairs(opened) do\n        if onPieceOpened then onPieceOpened(name) end\n    end\nend\n\nfunction piece(name)\n    return PIECES[name] and getObjectFromGUID(PIECES[name]) or nil\nend\n\n-- The spawn zones on the board: {guid, zone, active, blue, object}.\nfunction spawnZones()\n    local zombies, out = movement(), {}\n    if not zombies or not zombies.call(\"refreshMap\") then return out end\n    for _, spawn in ipairs(zombies.call(\"getSpawnTargets\") or {}) do\n        local object = getObjectFromGUID(spawn.guid)\n        if object then\n            local image = (object.getCustomObject() or {}).diffuse or \"\"\n            table.insert(out, {guid = spawn.guid, zone = spawn.zone, active = spawn.active, object = object,\n                               blue = image:find(BLUE_SPAWN, 1, true) ~= nil})\n        end\n    end\n    return out\nend\n\nfunction blueSpawn()\n    for _, spawn in ipairs(spawnZones()) do\n        if spawn.blue then return spawn end\n    end\nend\n\n-- Turn on the blue spawn zone, laid out as inactive.\nfunction activateBlueSpawn()\n    if STATE.blueActive then return end\n    local spawn = blueSpawn()\n    if not spawn then\n        say(\"Attivate la zona di spawn blu: non la trovo sul tabellone.\")\n        return\n    end\n    STATE.blueActive = true\n    if spawn.object.getLuaScript():find(\"function createScriptingZone\", 1, true) then\n        spawn.object.call(\"createScriptingZone\", {})\n    else\n        spawn.object.setName(\"Zombie Spawn\") -- Not replaced with a scripted one (yet)\n    end\n    spawn.object.highlightOn({0.2, 0.5, 1}, 10)\n    say(\"La zona di spawn blu è attiva.\")\nend\n\nfunction zoneOf(object)\n    local zombies = movement()\n    local p = object.getPosition()\n    return zombies and zombies.call(\"zoneAtPoint\", {x = p.x, z = p.z}) or nil\nend\n\nABOMINATIONS = {\"abomination\", \"abominatroll\", \"abominotaur\", \"abominalpha\", \"abominarat\", \"ablobination\",\n                \"wolfbomination\"}\n\nfunction extraActivation(types)\n    whenIdle(function()\n        local zombies = movement()\n        if zombies then zombies.call(\"extraActivation\", {types = types, automatic = true}) end\n    end)\nend\n\n\n-------------------------------------------------------------------------------------------------\n-- Abomination deck: stands in for the Zombie cards the quest sets aside\n-------------------------------------------------------------------------------------------------\n\nABOMINATION_DECK = {\"Abominalpha\", \"Abominotaur\", \"Abominatroll\", \"Abominarat\"}\n\n-- size cards, each kind once before any comes back.\nfunction newAbominationDeck(size)\n    local deck, kinds = {}, {}\n    for i = 1, size do\n        if #kinds == 0 then\n            for k, kind in ipairs(ABOMINATION_DECK) do kinds[k] = kind end\n            shuffle(kinds)\n        end\n        deck[i] = table.remove(kinds)\n    end\n    STATE.deck = deck\nend\n\n-- Draw a card and put the figure in the Zone of an object. Returns the kind, or nil at the end of\n-- the deck.\nfunction drawAbomination(where)\n    local kind = table.remove(STATE.deck)\n    if not kind then return nil end\n    local zone = zoneOf(where)\n    local bag = figureBag(kind)\n    local done = zone and bag and movement().call(\"spawnInZone\", {zone = zone.zone,\n        pieces = {{objectGUID = bag.guid, pieceName = kind, size = {x = 2, y = 2, z = 2}}}})\n    say(\"Mazzo Abominazioni: \" .. kind .. (done and \"\" or \". Mettete a mano la miniatura\") .. \". Carte rimaste: \"\n        .. #STATE.deck .. \".\")\n    return kind\nend\n\nfunction figureBag(kind)\n    for _, name in ipairs({\"1 \" .. kind, kind}) do\n        for _, object in ipairs(getObjects()) do\n            if object.getName() == name and (object.type == \"Infinite\" or object.type == \"Bag\" and object.getQuantity() > 0) then\n                return object\n            end\n        end\n    end\nend\n\n\n-------------------------------------------------------------------------------------------------\n-- Spawn before the first turn\n-------------------------------------------------------------------------------------------------\n\nfunction uiFirstSpawn(_, playerColor)\n    local turn = turnControl()\n    if not turn or turn.getVar(\"QUEST_API\") ~= QUEST_API or not turn.call(\"extraSpawn\") then\n        printToColor(\"Non adesso: servono le zone di spawn sostituite (Spawn Zones, Replace spawn zones) \"\n            .. \"e nessuno spawn o movimento in corso.\", playerColor)\n    end\nend\n\n\n\n-------------------------------------------------------------------------------------------------\n-- Quest 5: Le Lien Obscur\n-- The Abominations have the tag \"Frozen\" (Zombie Movement skips them) until the blue or the green\n-- door opens. Drawing a Necromancer turns on the blue spawn zone, which draws every Necromancer\n-- that didn't come from it; they open the green door themselves.\n-------------------------------------------------------------------------------------------------\n\nRULES = {goalSpawn = BLUE_SPAWN}\nARCHIVES = {\n    {\"+3 XP a chi ha preso l'obiettivo.\"},\n    {\"1 Walker appare nella zona di chi ha preso l'obiettivo.\"},\n    {\"Chi ha preso l'obiettivo ha +2 dadi in combattimento fino alla fine della sua attivazione.\"},\n    {\"Nessun effetto.\"},\n    {\"Chi ha preso l'obiettivo perde 1 azione.\"},\n    {\"Metti 3 segnalini rumore nella zona di chi ha preso l'obiettivo.\"},\n    {\"Nella prossima fase degli zombie, invece del pulsante Spawn: pescate a mano 1 carta per zona di spawn, \"\n        .. \"scartatene 1 se volete e assegnate le altre come preferite.\"},\n    {\"1 Runner appare nella zona di chi ha preso l'obiettivo.\"},\n    {\"Chi ha preso l'obiettivo deve fare subito 1 movimento gratuito.\"},\n    {\"Chi ha preso l'obiettivo ha Inafferrabile (Slippery) fino a fine turno.\"},\n}\n\nfunction piecesChanged()\n    RULES.necromancerOpens = {PIECES.greenDoor}\nend\n\nfunction onPieceOpened(name)\n    if (name == \"greenDoor\" or name == \"blueDoor\") and not STATE.awake then\n        STATE.awake = true\n        for _, figure in ipairs(getObjectsWithTag(\"Frozen\")) do\n            figure.removeTag(\"Frozen\")\n            figure.setLock(false)\n        end\n        say(\"Le Abominazioni si svegliano: da adesso si muovono.\")\n    end\nend\n\nfunction onNecromancerCard()\n    activateBlueSpawn()\nend\n",
+       "LuaScriptState": "",
+       "XmlUI": "",
+       "Tags": [
+        "QuestRules"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
