@@ -1,6 +1,6 @@
 # Sombres Curiosités
 
-Fan campaign for Zombicide: Black Plague by **Kristovm**, published here with the author's permission.
+Fan campaign for Zombicide: Black Plague by **Kristovm**
 Original quests and full rules: [kristovmblog.blogspot.com](https://kristovmblog.blogspot.com/2026/12/sombres-curiosites.html).
 
 Seven Tabletop Simulator saved objects, one per quest. Each has the map, the tokens and a card ("Cronache Z") with
